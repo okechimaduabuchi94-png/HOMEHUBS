@@ -1,0 +1,6 @@
+{
+  "name": "Ilewa — Nigerian Real Estate Marketplace",
+  "description": "Connect with verified Nigerian real estate agents, explore architectural properties across Lagos, Abuja, Port Harcourt, and Ibadan on Google Maps, and book property inspections.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
